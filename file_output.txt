@@ -1,0 +1,4 @@
+PS C:\Users\ak012\OneDrive\Desktop\Java> javac file_reader.java
+PS C:\Users\ak012\OneDrive\Desktop\Java> java f1
+This is  just an sample file..
+In this we will display the contents of the file ..
