@@ -1,1 +1,1 @@
-# file_reader
+Displaying contents of a file.
